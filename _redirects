@@ -1,0 +1,4 @@
+# Si la función de vista previa (/s/*) no está activa todavía, servimos la tienda
+# y el propio sitio lleva al visitante a la ficha del producto. Cuando la Edge
+# Function está activa, ella tiene prioridad y muestra la foto del producto.
+/s/*   /index.html   200

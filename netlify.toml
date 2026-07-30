@@ -1,0 +1,6 @@
+# Configuración de Netlify.
+# La edge function "share" genera la vista previa por producto cuando compartes /s/<slug>.
+
+[[edge_functions]]
+path = "/s/*"
+function = "share"
